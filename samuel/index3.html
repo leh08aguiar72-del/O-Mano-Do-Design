@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O mano do design - Samuel Bastos</title>
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #000; /* Fundo preto */
+      color: #fff; /* Texto branco */
+    }
+
+    header {
+      background-color: #333; /* barra cinza escuro */
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin-bottom: 5px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #ccc;
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    .gallery {
+      display: flex;
+      overflow-x: auto;
+      gap: 20px;
+      padding-bottom: 20px;
+    }
+
+    .gallery::-webkit-scrollbar {
+      height: 10px;
+    }
+
+    .gallery::-webkit-scrollbar-thumb {
+      background-color: #555;
+      border-radius: 5px;
+    }
+
+    .product {
+      min-width: 250px;
+      background-color: #222;
+      border-radius: 8px;
+      padding: 10px;
+      flex-shrink: 0;
+      text-align: center;
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+
+    .product p {
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+
+    .contact {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .contact a {
+      display: inline-block;
+      background-color: #25D366; /* verde WhatsApp */
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .contact a:hover {
+      background-color: #128C7E;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>O mano do design</h1>
+    <p>Samuel Bastos</p>
+  </header>
+
+  <main>
+    <div class="gallery">
+      <div class="product">
+        <img src="produto1.jpg" alt="Produto 1">
+        <p>Camiseta estilizada com estampa exclusiva.</p>
+      </div>
+      <div class="product">
+        <img src="produto2.jpg" alt="Produto 2">
+        <p>Moletom confortável com design moderno.</p>
+      </div>
+      <div class="product">
+        <img src="produto3.jpg" alt="Produto 3">
+        <p>Boné com grafismos urbanos únicos.</p>
+      </div>
+      <!-- Adicione mais produtos aqui -->
+    </div>
+
+    <div class="contact">
+      <a href="https://wa.me/5591999999999" target="_blank">📱 Converse no WhatsApp</a>
+    </div>
+  </main>
+
+</body>
+</html>
